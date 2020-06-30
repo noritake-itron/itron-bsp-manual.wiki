@@ -3,7 +3,7 @@
 ---
 ## Index
 
-* [Noritake-Itron-BSP-information](https://github.com/noritake-itron/itron-bsp-manual/wiki/Noritake-Itron-BSP-information)
+* [Noritake-Itron BSP information](https://github.com/noritake-itron/itron-bsp-manual/wiki/Noritake-Itron-BSP-information)
 * [Build the Yocto linux](https://github.com/noritake-itron/itron-bsp-manual/wiki/build-the-yocto-linux)
 * [Build the U-Boot out of tree](https://github.com/noritake-itron/itron-bsp-manual/wiki/build-the-u-boot-out-of-tree)
 * [Build the Linux kernel out of tree](https://github.com/noritake-itron/itron-bsp-manual/wiki/build-the-linux-kernel-out-of-tree)
