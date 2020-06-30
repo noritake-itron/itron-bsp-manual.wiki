@@ -1,4 +1,4 @@
-## Noritake-Itron Board Support Platform User Manual
+## Noritake-Itron BSP User Manual
 
 ### Index
 
