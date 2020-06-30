@@ -15,6 +15,5 @@
 * [Setting up Ubuntu Linux on a Virtual Machine](https://github.com/noritake-itron/itron-bsp-manual/wiki/setting-up-ubuntu-linux-on-a-virtual-machine)
 
 ---
-###### *[<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home#markdown-header-Noritake-Itron-Board-Support-Platform User-Manual)*
-
+###### [<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home#markdown-header-Noritake-Itron-Board-Support-Platform-User-Manual)
 ---
