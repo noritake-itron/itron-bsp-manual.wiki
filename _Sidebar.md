@@ -1,6 +1,6 @@
-## Noritake-Itron BSP User Manual
+### Noritake-Itron BSP User Manual
 
-### Index
+#### Index
 
 * [Noritake-Itron BSP information](https://github.com/noritake-itron/itron-bsp-manual/wiki/Noritake-Itron-BSP-information)
 * [Build the Yocto linux](https://github.com/noritake-itron/itron-bsp-manual/wiki/build-the-yocto-linux)
