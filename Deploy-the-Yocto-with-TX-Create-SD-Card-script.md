@@ -1,0 +1,1 @@
+# Deploy the Yocto with TX Create SD Card script
