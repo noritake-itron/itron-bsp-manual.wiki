@@ -1,0 +1,1 @@
+# Qt5 and the Qt Creator for Yocto
