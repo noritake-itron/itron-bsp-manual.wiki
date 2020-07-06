@@ -153,7 +153,7 @@ The following distros are supported by Noritake-Itron:
 * **fsl-imx-xwayland**: Distro for Wayland with X11. This distro includes both Wayland and X11 features.
 
 ---
-######*[ << . ](#Supported-Yocto-features-and-options) [5](#markdown-header-5) [ . >> ](#markdown-header-6)*
+###### *[ << . ](#Supported-Yocto-features-and-options) [4](#Setup-and-build-Yocto) [ . >> ](#Deploy-an-image-to-a-bootable-SD-card)*
 ---
 
 ## Setup and build Yocto
@@ -166,24 +166,18 @@ You can use the command below to setup environment.
 $ MACHINE=<tx10> DISTRO=<fsl-imx-wayland/fsl-imx-xwayland> . setup-environment <build_directory_name>
 ```
 
-###### *Note: **<tx070s|tx101s|tx070l|tx070u>** - please choose the proper machine*
+###### *Note: **<tx10>** - please choose the proper machine*
 
-###### *Note: **<fslc-x11/fslc-framebuffer/fslc-wayland/fslc-xwayland>** - please choose the proper distro name**
+###### *Note: **<fsl-imx-wayland/fsl-imx-xwayland>** - please choose the proper distro name**
 
 ###### *Note: **<build_directory_name>** - please select the directory name*
 
 #### Examples
 
-* X11 GUI demo image - **fslc-x11** - for the **TX070S**:
+* XWayland GUI demo image - **fsl-imx-xwayland** - for the **TX10**:
 ```
 $ cd ~/itron-fslc-yocto
-$ MACHINE=tx070s DISTRO=fslc-x11 . setup-environment build_x11
-```
-
-* Console only demo image - **fslc-framebuffer** - for the **TX070S**:
-```
-$ cd ~/itron-fslc-yocto
-$ MACHINE=tx070s DISTRO=fslc-framebuffer . setup-environment build_fb
+$ MACHINE=tx10 DISTRO=fsl-imx-xwayland . setup-environment build_xwayland
 ```
 
 ### Configure Yocto
@@ -336,7 +330,7 @@ $ bitbake -c cleansstate recipe
 Remove tmp dir and sstate-cache and downloads.
 
 ---
-######*[ << . ](#markdown-header-5) [6](#markdown-header-6) [ . >> ](#markdown-header-7)*
+###### *[ << . ](#Setup-and-build-Yocto) [5](#Deploy-an-image-to-a-bootable-SD-card) [ . >> ](#The-Yocto-toolchain)*
 ---
 
 ## Deploy an image to a bootable SD card
@@ -375,7 +369,7 @@ $ sudo MACHINE=tx070s ../sources/meta-itron-fslc/scripts/tx_yocto_sdcard/tx-crea
 
 * -r Create recovery card. You can use that card to install Yocto on the eMMC.
 
-* -rb Select an alternative building directory for recovery (eMMC) image (build_x11_v2 etc.).
+* -rb Select an alternative building directory for recovery (eMMC) image.
 
 * -ri Select an alternative image name for recovery (eMMC) image. Choose between fsl-image-gui or fsl-image-qt5.
 
@@ -386,7 +380,7 @@ $ sudo MACHINE=tx070s ../sources/meta-itron-fslc/scripts/tx_yocto_sdcard/tx-crea
 If you don't use the '-a' option, a default rootfs size of 3700MiB will be used.
 
 ---
-######*[ << . ](#markdown-header-6) [7](#markdown-header-7) [ . >> ](#markdown-header-back-to-top)*
+###### *[ << . ](#Deploy-an-image-to-a-bootable-SD-card) [6](#The-Yocto-toolchain)*
 ---
 
 ## The Yocto toolchain
@@ -427,8 +421,8 @@ $ source /opt/fslc-fb/2.4.1/environment-setup-armv7at2hf-neon-fslc-linux-gnueabi
 ```
 
 ---
-######*[<< back to Top](#Build-the-Yocto-Linux)*
+###### *[<< back to Top](#Build-the-Yocto-Linux)*
 
-######*[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
+###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 
 ---
