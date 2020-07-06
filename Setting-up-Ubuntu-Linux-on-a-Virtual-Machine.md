@@ -1,11 +1,8 @@
 ### [Noritake-Itron Board Support Platform User Manual](https://github.com/noritake-itron/itron-bsp-manual/wiki)
 # Setting up Ubuntu Linux on a Virtual Machine
 
-### [Noritake-Itron Board Support Platform User Manual](https://github.com/noritake-itron/itron-bsp-manual/wiki)
-# Setting up Ubuntu Linux on a Virtual Machine
-
 ---
-######*[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
+###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 
 ---
 ## Index
@@ -112,7 +109,7 @@ When all is done you’ll be presented with the Ubuntu login screen. So enter yo
 Click the clock in the top right to set your time and date settings.
 
 ---
-######*[<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/edit/setting-up-ubuntu-linux-on-a-virtual-machine)*
+###### *[<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/edit/setting-up-ubuntu-linux-on-a-virtual-machine)*
 
-######*[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
+###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 ---
