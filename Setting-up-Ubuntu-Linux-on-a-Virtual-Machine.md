@@ -6,13 +6,13 @@
 
 ---
 ## Index
-* [Downloading VMware Workstation](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-Downloading-VMware-Workstation)
-* [Installing VMware Workstation](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-Installing-VMware-Workstation)
-* [After Installation](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-After-Installation)
-* [Installing Ubuntu in VMware](#installing-ubuntu-in-vmware)
+* [Downloading VMware Workstation](#Downloading-VMware-Workstation)
+* [Installing VMware Workstation](#Installing-VMware-Workstation)
+* [After Installation](#After-Installation)
+* [Installing Ubuntu in VMware](#Installing-Ubuntu-in-VMware)
 
 ---
-###### *[ << . ](#markdown-header-Noritake-Itron-Board-Support-Platform-User-Manual) [1](#markdown-header-1) [ . >> ](#markdown-header-2)*
+###### *[ << . ](#Noritake-Itron-Board-Support-Platform-User-Manual) [1](#Downloading-VMware-Workstation) [ . >> ](#Installing-VMware-Workstation)*
 ---
 Note: This method is for a Windows virtual machine.
 
@@ -35,7 +35,7 @@ If the installer fails to download, try:
 * Disable the pop-up blocker in your web browser
 * Download using a different web browser application
 ---
-###### *[ << . ](#markdown-header-1) [2](#markdown-header-2) [ . >> ](#markdown-header-3)*
+###### *[ << . ](#Downloading-VMware-Workstation) [2](#Installing-VMware-Workstation) [ . >> ](#After-Installation)*
 ---
 ## Installing VMware Workstation
 
@@ -62,7 +62,7 @@ Follow the on-screen instructions to finish the installation.
 Restart the host machine.
 
 ---
-###### *[ << . ](#markdown-header-2) [3](#markdown-header-3) [ . >> ](#markdown-header-4)*
+###### *[ << . ](#Installing-VMware-Workstation) [3](#After-Installation) [ . >> ](#Installing-Ubuntu-in-VMware)*
 ---
 
 ## After Installation
@@ -74,7 +74,7 @@ On Windows host systems:
 * To start VMware Workstation on a Windows host system, select Start > Programs > VMware Workstation.
 
 ---
-###### *[ << . ](#markdown-header-3) [4](#markdown-header-4) [ . >> ](#markdown-header-back-to-top)*
+###### *[ << . ](#After-Installation) [4](#Installing-Ubuntu-in-VMware) [ . >> ](#back-to-top)*
 ---
 
 ## Installing Ubuntu in VMware
