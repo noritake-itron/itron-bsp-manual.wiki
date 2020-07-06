@@ -32,7 +32,7 @@
 * fsl-image-qt4
 
 ---
-###### *[ << . ](#Release-Notes) [1](#Noritake-Itron-Repositories)*
+###### *[ << . ](#Release-Notes) [2](#Noritake-Itron-Repositories)*
 ---
 
 ## Noritake-Itron Repositories
@@ -48,7 +48,7 @@
 | U-Boot | uboot-imx | https://github.com/noritake-itron/uboot-imx |
 
 ---
-###### *[<< back to Top](#Setting-up-Ubuntu-Linux-on-a-Virtual-Machine)*
+###### *[<< back to Top](#Noritake-Itron-BSP-information)*
 
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 ---
