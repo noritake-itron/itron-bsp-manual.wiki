@@ -38,9 +38,9 @@ The following images are provided by Noritake-Itron for evaluation purpose:
 
 The following distros are supported by Noritake-Itron:
 
-* **fslc-wayland**: Distro for Wayland without X11. This distro includes Wayland feature but doesn't have X11 support.
+* **fsl-imx-wayland**: Distro for Wayland without X11. This distro includes Wayland feature but doesn't have X11 support.
 
-* **fslc-xwayland**: Distro for Wayland with X11. This distro includes both Wayland and X11 features.
+* **fsl-imx-xwayland**: Distro for Wayland with X11. This distro includes both Wayland and X11 features.
 
 
 ---
