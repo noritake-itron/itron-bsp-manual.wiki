@@ -132,13 +132,13 @@ $ repo sync -j4
 
 ### Supported machines
 
-The following machines are provided by Itron:
+The following machines are provided by Noritake-Itron:
 
 * **tx10**: The i.MX8Mini board with the 10.1-inch TFT display (LVDS 1280x800).
 
 ### Supported images
 
-The following images are provided by Itron for evaluation purpose:
+The following images are provided by Noritake-Itron for evaluation purpose:
 
 * **fsl-image-gui**: Default Itron demo image with a GUI without any QT content. This image recipe works on all backends for X11, DirectFB, Frame Buffer and Wayland.
 
@@ -146,14 +146,14 @@ The following images are provided by Itron for evaluation purpose:
 
 ### Supported distros
 
-The following distros are supported by Itron:
+The following distros are supported by Noritake-Itron:
 
-* **fslc-wayland**: Distro for Wayland without X11. This distro includes Wayland feature but doesn't have X11 support.
+* **fsl-imx-wayland**: Distro for Wayland without X11. This distro includes Wayland feature but doesn't have X11 support.
 
-* **fslc-xwayland**: Distro for Wayland with X11. This distro includes both Wayland and X11 features.
+* **fsl-imx-xwayland**: Distro for Wayland with X11. This distro includes both Wayland and X11 features.
 
 ---
-######*[ << . ](#markdown-header-4) [5](#markdown-header-5) [ . >> ](#markdown-header-6)*
+######*[ << . ](#Supported-Yocto-features-and-options) [5](#markdown-header-5) [ . >> ](#markdown-header-6)*
 ---
 
 ## Setup and build Yocto
@@ -163,7 +163,7 @@ The following distros are supported by Itron:
 You can use the command below to setup environment.
 
 ```
-$ MACHINE=<tx070s|tx101s|tx070l|tx070u> DISTRO=<fslc-x11/fslc-framebuffer/fslc-wayland/fslc-xwayland> . setup-environment <build_directory_name>
+$ MACHINE=<tx10> DISTRO=<fsl-imx-wayland/fsl-imx-xwayland> . setup-environment <build_directory_name>
 ```
 
 ###### *Note: **<tx070s|tx101s|tx070l|tx070u>** - please choose the proper machine*
