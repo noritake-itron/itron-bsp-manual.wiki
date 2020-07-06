@@ -12,7 +12,7 @@
 * [Installing Ubuntu in VMware](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-installing-ubuntu-in-vmware)
 
 ---
-######*[ << . ](#markdown-header-tx-software-platform-manual) [1](#markdown-header-1) [ . >> ](#markdown-header-2)*
+###### *[ << . ](#markdown-header-Noritake-Itron-Board-Support-Platform-User-Manual) [1](#markdown-header-1) [ . >> ](#markdown-header-2)*
 ---
 Note: This method is for a Windows virtual machine.
 
@@ -96,7 +96,7 @@ This brings you to the confirmation page. Click “Customize Hardware”.
 
 In the hardware options section select the amount of memory you want the VM to use. Leave everything else as it is and click Close. 
 
-[View our recommended settings here](https://github.com/noritake-itron/itron-bsp-manual/wiki/build-the-yocto-linux#markdown-header-2)
+[View our recommended settings here](https://github.com/noritake-itron/itron-bsp-manual/wiki/Build-the-Yocto-Linux#markdown-header-2)
 
 This brings you back to the confirmation page. Click Finish.
 
@@ -109,7 +109,7 @@ When all is done you’ll be presented with the Ubuntu login screen. So enter yo
 Click the clock in the top right to set your time and date settings.
 
 ---
-###### *[<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/edit/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine)*
+###### *[<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine)*
 
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 ---
