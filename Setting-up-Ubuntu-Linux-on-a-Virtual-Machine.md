@@ -74,7 +74,7 @@ On Windows host systems:
 * To start VMware Workstation on a Windows host system, select Start > Programs > VMware Workstation.
 
 ---
-###### *[ << . ](#After-Installation) [4](#Installing-Ubuntu-in-VMware) [ . >> ](#back-to-top)*
+###### *[ << . ](#After-Installation) [4](#Installing-Ubuntu-in-VMware) [ . >> ](#<<-back-to-Top)*
 ---
 
 ## Installing Ubuntu in VMware
