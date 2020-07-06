@@ -24,15 +24,15 @@
 
 The following machines are provided by Noritake-Itron:
 
-tx10: The i.MX8Mini board with the 10.1-inch TFT display (LVDS 1280x800).
+* **tx10**: The i.MX8Mini board with the 10.1-inch TFT display (LVDS 1280x800).
 
 ### Supported images
 
 The following images are provided by Noritake-Itron for evaluation purpose:
 
-fsl-image-gui: Default Itron demo image with a GUI without any QT content. This image recipe works on all backends for X11, DirectFB, Frame Buffer and Wayland.
+* **fsl-image-gui**: Default Itron demo image with a GUI without any QT content. This image recipe works on all backends for X11, DirectFB, Frame Buffer and Wayland.
 
-fsl-image-qt5: Extends fsl-image-gui image with QT5.X support and various QT samples for X11, Frame Buffer and Wayland backends.
+* **fsl-image-qt5**: Extends fsl-image-gui image with QT5.X support and various QT samples for X11, Frame Buffer and Wayland backends.
 
 ### Supported distro
 
