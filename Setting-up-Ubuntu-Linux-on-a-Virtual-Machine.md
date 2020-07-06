@@ -6,10 +6,10 @@
 
 ---
 ## Index
-* [Downloading VMware Workstation](https://github.com/noritake-itron/itron-bsp-manual/wiki/setting-up-ubuntu-linux-on-a-virtual-machine#markdown-header-downloading-vmware-workstation)
-* [Installing VMware Workstation](https://github.com/noritake-itron/itron-bsp-manual/wiki/setting-up-ubuntu-linux-on-a-virtual-machine#markdown-header-installing-vmware-workstation)
-* [After Installation](https://github.com/noritake-itron/itron-bsp-manual/wiki/setting-up-ubuntu-linux-on-a-virtual-machine#markdown-header-after-installation)
-* [Installing Ubuntu in VMware](https://github.com/noritake-itron/itron-bsp-manual/wiki/setting-up-ubuntu-linux-on-a-virtual-machine#markdown-header-installing-ubuntu-in-vmware)
+* [Downloading VMware Workstation](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-downloading-vmware-workstation)
+* [Installing VMware Workstation](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-installing-vmware-workstation)
+* [After Installation](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-after-installation)
+* [Installing Ubuntu in VMware](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-installing-ubuntu-in-vmware)
 
 ---
 ######*[ << . ](#markdown-header-tx-software-platform-manual) [1](#markdown-header-1) [ . >> ](#markdown-header-2)*
@@ -35,7 +35,7 @@ If the installer fails to download, try:
 * Disable the pop-up blocker in your web browser
 * Download using a different web browser application
 ---
-######*[ << . ](#markdown-header-1) [2](#markdown-header-2) [ . >> ](#markdown-header-3)*
+###### *[ << . ](#markdown-header-1) [2](#markdown-header-2) [ . >> ](#markdown-header-3)*
 ---
 ## Installing VMware Workstation
 
@@ -62,7 +62,7 @@ Follow the on-screen instructions to finish the installation.
 Restart the host machine.
 
 ---
-######*[ << . ](#markdown-header-2) [3](#markdown-header-3) [ . >> ](#markdown-header-4)*
+###### *[ << . ](#markdown-header-2) [3](#markdown-header-3) [ . >> ](#markdown-header-4)*
 ---
 
 ## After Installation
@@ -74,7 +74,7 @@ On Windows host systems:
 * To start VMware Workstation on a Windows host system, select Start > Programs > VMware Workstation.
 
 ---
-######*[ << . ](#markdown-header-3) [4](#markdown-header-4) [ . >> ](#markdown-header-back-to-top)*
+###### *[ << . ](#markdown-header-3) [4](#markdown-header-4) [ . >> ](#markdown-header-back-to-top)*
 ---
 
 ## Installing Ubuntu in VMware
@@ -109,7 +109,7 @@ When all is done you’ll be presented with the Ubuntu login screen. So enter yo
 Click the clock in the top right to set your time and date settings.
 
 ---
-###### *[<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/edit/setting-up-ubuntu-linux-on-a-virtual-machine)*
+###### *[<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/edit/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine)*
 
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 ---
