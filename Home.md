@@ -13,6 +13,10 @@
 * [TX10 features and interfaces](https://github.com/noritake-itron/itron-bsp-manual/wiki/tx-features-and-interfaces)
 * [Qt5 and the Qt Creator for Yocto](https://github.com/noritake-itron/itron-bsp-manual/wiki/qt5-and-the-qt-creator-for-yocto)
 * [Setting up Ubuntu Linux on a Virtual Machine](https://github.com/noritake-itron/itron-bsp-manual/wiki/setting-up-ubuntu-linux-on-a-virtual-machine)
+  * Downloading VMware Workstation
+  * Installing VMware Workstation
+  * After Installation
+  * Installing Ubuntu in VMware
 
 ---
 ###### [<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home#markdown-header-Noritake-Itron-Board-Support-Platform-User-Manual)
