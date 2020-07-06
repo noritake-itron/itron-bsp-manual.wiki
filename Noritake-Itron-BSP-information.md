@@ -20,16 +20,28 @@
 * BSP: NXP Warrior BSP L4.19.35-1.1.0
 * Linux: Freescale imx_4.19.35-1.1.0
 
-### Supported boards
-* TX10
+### Supported machines
 
-### Supported distro
-* wayland
-* xwayland
+The following machines are provided by Noritake-Itron:
+
+tx10: The i.MX8Mini board with the 10.1-inch TFT display (LVDS 1280x800).
 
 ### Supported images
-* fsl-image-gui
-* fsl-image-qt4
+
+The following images are provided by Noritake-Itron for evaluation purpose:
+
+fsl-image-gui: Default Itron demo image with a GUI without any QT content. This image recipe works on all backends for X11, DirectFB, Frame Buffer and Wayland.
+
+fsl-image-qt5: Extends fsl-image-gui image with QT5.X support and various QT samples for X11, Frame Buffer and Wayland backends.
+
+### Supported distro
+
+The following distros are supported by Noritake-Itron:
+
+* **fslc-wayland**: Distro for Wayland without X11. This distro includes Wayland feature but doesn't have X11 support.
+
+* **fslc-xwayland**: Distro for Wayland with X11. This distro includes both Wayland and X11 features.
+
 
 ---
 ###### *[ << . ](#Release-Notes) [2](#Noritake-Itron-Repositories)*
