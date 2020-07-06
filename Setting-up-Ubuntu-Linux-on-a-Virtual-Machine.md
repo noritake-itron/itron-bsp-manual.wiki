@@ -9,7 +9,7 @@
 * [Downloading VMware Workstation](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-Downloading-VMware-Workstation)
 * [Installing VMware Workstation](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-Installing-VMware-Workstation)
 * [After Installation](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-After-Installation)
-* [Installing Ubuntu in VMware](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-Installing-Ubuntu-in-VMware)
+* [Installing Ubuntu in VMware](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine#markdown-header-installing-ubuntu-in-vmware)
 
 ---
 ###### *[ << . ](#markdown-header-Noritake-Itron-Board-Support-Platform-User-Manual) [1](#markdown-header-1) [ . >> ](#markdown-header-2)*
