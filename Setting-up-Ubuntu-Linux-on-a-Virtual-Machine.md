@@ -109,7 +109,7 @@ When all is done you’ll be presented with the Ubuntu login screen. So enter yo
 Click the clock in the top right to set your time and date settings.
 
 ---
-###### *[<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/Setting-up-Ubuntu-Linux-on-a-Virtual-Machine)*
+###### *[<< back to Top](#Setting-up-Ubuntu-Linux-on-a-Virtual-Machine)*
 
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 ---
