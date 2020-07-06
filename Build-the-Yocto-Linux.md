@@ -5,10 +5,6 @@
 
 ---
 ## Index
-* [Setting a development environment](#Setting-a-development-environment)
-* [Itron BSP platform](#Itron-BSP-platform)
-* [Supported Yocto features and options](#Supported-Yocto-features-and-options)
-
 * [Setting a development environment](#setting-a-development-environment)
   * [Supported Linux distributions](#supported-linux-distributions)
   * [Installation recommendations](#installation-recommendations)
@@ -138,13 +134,7 @@ $ repo sync -j4
 
 The following machines are provided by Itron:
 
-* **tx070s**: The i.MX6 board with the 7inch TFT display (LVDS 1024x600).
-
-* **tx101s**: The i.MX6 board with the 7inch TFT display (LVDS 1280x800).
-
-* **tx070u**: The i.MX6ULL board with the 7inch TFT display (RGB 800x480).
-
-* **tx070l**: The i.MX6UL board with the 7inch TFT display (LVDS 1024x600).
+* **tx10**: The i.MX8Mini board with the 10.1-inch TFT display (LVDS 1280x800).
 
 ### Supported images
 
@@ -157,10 +147,6 @@ The following images are provided by Itron for evaluation purpose:
 ### Supported distros
 
 The following distros are supported by Itron:
-
-* **fslc-x11**: Distro for X11 without Wayland. This distro includes X11 feature and doesn't have Wayland support.
-
-* **fslc-framebuffer**: Distro for Framebuffer graphical backend. This distro doesn't include X11 and Wayland features.
 
 * **fslc-wayland**: Distro for Wayland without X11. This distro includes Wayland feature but doesn't have X11 support.
 
