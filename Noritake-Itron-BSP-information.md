@@ -12,7 +12,7 @@
 ##
 ## Release Notes
 
-###### *[ << . ](#Noritake-Itron-Board-Support-Platform-User-Manual) [1](#Release-Notes) [ . >> ](#Noritake-Itron-Repositories)*
+###### *[ << . ](#Noritake-Itron-BSP-information) [1](#Release-Notes) [ . >> ](#Noritake-Itron-Repositories)*
 
 ### System build based on: 
 * Yocto: Poky 2.7
