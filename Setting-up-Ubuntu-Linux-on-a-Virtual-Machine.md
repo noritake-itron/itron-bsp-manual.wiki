@@ -14,7 +14,7 @@
 ##
 ## Downloading VMware Workstation
  
-###### *[ << . ](#Noritake-Itron-Board-Support-Platform-User-Manual) [1](#Downloading-VMware-Workstation) [ . >> ](#Installing-VMware-Workstation)*
+###### *[ << . ](#Setting-up-Ubuntu-Linux-on-a-Virtual-Machine) [1](#Downloading-VMware-Workstation) [ . >> ](#Installing-VMware-Workstation)*
 
 To download VMware Workstation:
  
