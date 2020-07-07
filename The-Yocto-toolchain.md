@@ -18,12 +18,12 @@
   * [Setting the Yocto environment](#setting-the-yocto-environment)
   * [Configure the Yocto system](#configure-the-yocto-system)
   * [Build the toolchain](#build-the-toolchain)
-  * [Build the complete SDK(#build-the-complete-SDK)
+  * [Build the complete SDK](#build-the-complete-SDK)
 * [Install the toolchain](#install-the-toolchain)
 * [Use the toolchain](#use-the-toolchain)
 
 ---
-###### *[ << . ](#markdown-header-tx-software-platform-manual) [1](#Setting-a-development-environment) [ . >> ](#2)*
+###### *[ << . ](#markdown-header-tx-software-platform-manual) [1](#Setting-a-development-environment) [ . >> ](#itron-bsp-platform)*
 ---
 
 ## Setting a development environment
@@ -74,7 +74,7 @@ libncurses5 libncurses5-dev libncursesw5-dev libelf-dev zlib1g-dev
 ```
 
 ---
-###### *[ << . ](#1) [2](#Itron-BSP-platform) [ . >> ](#3)*
+###### *[ << . ](#Setting-a-development-environment) [2](#Itron-BSP-platform) [ . >> ](#Setup and build the toolchain)*
 ---
 
 ## Itron BSP platform
@@ -119,7 +119,7 @@ repo sync -j4
 ```
 
 ---
-###### *[ << . ](#2) [3](#Setup and build the toolchain) [ . >> ](#4)*
+###### *[ << . ](#Itron-BSP-platform) [3](#Setup and build the toolchain) [ . >> ](#Install-the-toolchain)*
 ---
 
 ## Setup and build the toolchain
@@ -177,7 +177,7 @@ bitbake -c populate_sdk fsl-image-qt5
 ```
 
 ---
-###### *[ << . ](#3) [4](#Install-the-toolchain) [ . >> ](#5)*
+###### *[ << . ](#Setup and build the toolchain) [4](#Install-the-toolchain) [ . >> ](#Use the toolchain)*
 ---
 
 ## Install the toolchain
@@ -203,7 +203,7 @@ tmp/deploy/sdk/fsl-imx-xwayland-glibc-x86_64-fsl-image-qt5-aarch64-toolchain-4.1
 ###### *Note: to run commands above you have to be inside the Yocto build directory*
 
 ---
-###### *[ << . ](#4) [5](#Use the toolchain)*
+###### *[ << . ](#Install-the-toolchain) [5](#Use the toolchain)*
 ---
 
 ## Use the toolchain
