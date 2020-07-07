@@ -25,6 +25,7 @@
   * [Script options](#script-options)
 * [The Yocto toolchain](#yocto-toolchain)
   * [Build the toolchain](#build-the-toolchain)
+  * [Build the complete SDK(#build-the-complete-SDK)
   * [Install the toolchain](#install-the-toolchain)
   * [Use the toolchain](#use-the-toolchain)
 
@@ -96,20 +97,20 @@ Repo is a tool built on top of Git. Repo helps manage many Git repositories, doe
 Install the `repo` utility:
 
 ```
-$ mkdir ~/bin
-$ curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
-$ chmod a+x ~/bin/repo
+mkdir ~/bin
+curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
+chmod a+x ~/bin/repo
 ```
 
 ### Download Yocto Warrior BSP
 
 Download the BSP source:
 ```
-$ PATH=${PATH}:~/bin
-$ mkdir ~/itron-fslc-yocto
-$ cd ~/itron-fslc-yocto
-$ repo init -u https://github.com/noritake-itron/itron-bsp-platform.git -b fsl-warrior
-$ repo sync -j4
+PATH=${PATH}:~/bin
+mkdir ~/itron-fslc-yocto
+cd ~/itron-fslc-yocto
+repo init -u https://github.com/noritake-itron/itron-bsp-platform.git -b fsl-warrior
+repo sync -j4
 ```
 
 At the end of the commands, you have every metadata you need to start work with.
@@ -121,11 +122,11 @@ The source code is checked out at `itron-fslc-yocto/sources`.
 To update BSP sources please use the following command:
 
 ```
-$ repo sync -j4
+repo sync -j4
 ```
 
 ---
-###### *[ << . ](#Itron-BSP-platform) [2](#Supported-Yocto-features-and-options) [ . >> ](#markdown-header-5)*
+###### *[ << . ](#Itron-BSP-platform) [3](#Supported-Yocto-features-and-options) [ . >> ](#markdown-header-5)*
 ---
 
 ## Supported Yocto features and options
@@ -163,7 +164,7 @@ The following distros are supported by Noritake-Itron:
 You can use the command below to setup environment.
 
 ```
-$ MACHINE=<tx10> DISTRO=<fsl-imx-wayland/fsl-imx-xwayland> . setup-environment <build_directory_name>
+MACHINE=<tx10> DISTRO=<fsl-imx-wayland/fsl-imx-xwayland> . setup-environment <build_directory_name>
 ```
 
 ###### *Note: **<tx10>** - please choose the proper machine*
@@ -176,8 +177,8 @@ $ MACHINE=<tx10> DISTRO=<fsl-imx-wayland/fsl-imx-xwayland> . setup-environment <
 
 * XWayland GUI demo image - **fsl-imx-xwayland** - for the **TX10**:
 ```
-$ cd ~/itron-fslc-yocto
-$ MACHINE=tx10 DISTRO=fsl-imx-xwayland . setup-environment build_xwayland
+cd ~/itron-fslc-yocto
+MACHINE=tx10 DISTRO=fsl-imx-xwayland . setup-environment build_xwayland
 ```
 
 ### Configure Yocto
@@ -189,14 +190,14 @@ That is optional but you can change the download directory.
 Create a /opt/yocto_downloads directory and set its permissions:
 
 ```
-$ sudo mkdir /opt/yocto_downloads
-$ sudo chmod 777 /opt/yocto_downloads/
+sudo mkdir /opt/yocto_downloads
+sudo chmod 777 /opt/yocto_downloads/
 ```
 
 Direct downloads to it, by replacing 'DL_DIR ?= "${BSPDIR}/downloads/"' with 'DL_DIR = "/opt/yocto_downloads/"' in conf/local.conf:
 
 ```
-$ sed -i 's/DL_DIR ?= "${BSPDIR}\/downloads/DL_DIR = "\/opt\/yocto_downloads/g' conf/local.conf
+sed -i 's/DL_DIR ?= "${BSPDIR}\/downloads/DL_DIR = "\/opt\/yocto_downloads/g' conf/local.conf
 ```
 
 #### Performance
@@ -215,7 +216,7 @@ PARALLEL_MAKE="-j 2"
 ```
 or
 ```
-$ sed -i '/DL_DIR =/i \
+sed -i '/DL_DIR =/i \
 BB_NUMBER_THREADS="2" \
 PARALLEL_MAKE="-j 2" \
 ' conf/local.conf
@@ -292,13 +293,13 @@ Launch the bitbake command:
 * Without Qt content:
 
 ```
-$ bitbake fsl-image-gui
+bitbake fsl-image-gui
 ```
 
 * With Qt content:
 
 ```
-$ bitbake fsl-image-qt5
+bitbake fsl-image-qt5
 ```
 
 #### Build errors
@@ -315,17 +316,17 @@ Sometimes after a crash, you have to clean up your **tmp** dir for the given pac
 You can use following bitbake commands to do that:
 
 ```
-$ bitbake -c clean recipe
+bitbake -c clean recipe
 ```
 That command remove tmp dir.
 
 ```
-$ bitbake -c cleanall recipe
+bitbake -c cleanall recipe
 ```
 Remove tmp dir and sstate-cache.
 
 ```
-$ bitbake -c cleansstate recipe
+bitbake -c cleansstate recipe
 ```
 Remove tmp dir and sstate-cache and downloads.
 
@@ -339,13 +340,12 @@ To deploy the image you can use the Itron SD card creation script.
 
 ### Script usage
 
-```
-$ sudo MACHINE=<tx070s|tx101s|tx070l|tx070u> ../sources/meta-itron-fslc/scripts/tx_yocto_sdcard/tx-create-yocto-sdcard.sh [options] /dev/sdX
+sudo MACHINE=<tx10> ./create-yocto-sdcard.sh [options] /dev/sdX
 ```
 
 ###### *Note: **/dev/sdX** - change /dev/sdX to your device name*
 
-###### *Note: **<tx070s|tx101s|tx070l|tx070u>** - please choose the proper machine*
+###### *Note: **<tx10>** - please choose the proper machine*
 
 ###### *Note: **[options]** - please add chosen options*
 
@@ -354,7 +354,7 @@ $ sudo MACHINE=<tx070s|tx101s|tx070l|tx070u> ../sources/meta-itron-fslc/scripts/
 example:
 
 ```
-$ sudo MACHINE=tx070s ../sources/meta-itron-fslc/scripts/tx_yocto_sdcard/tx-create-yocto-sdcard.sh -b build_fb -i fsl-image-qt5 -a /dev/sdc
+sudo MACHINE=tx10 ./create-yocto-sdcard.sh -b build_xwayland -i fsl-image-qt5 -a /dev/sdd
 ```
 
 ### Script options
@@ -392,15 +392,29 @@ You can build the standard toolchain or the toolchain the support for Qt5
 To build the toolchain without the Qt support please use the following command:
 
 ```
-$ bitbake meta-ide-support
-$ bitbake meta-toolchain
+bitbake meta-ide-support
+bitbake meta-toolchain
 ```
 
 To build the toolchain with the Qt support please use the following command:
 
 ```
-$ bitbake meta-ide-support
-$ bitbake meta-toolchain-qt
+bitbake meta-ide-support
+bitbake meta-toolchain-qt
+```
+
+### Build the complete SDK
+
+To compile applications that require libraries other than glibc you should build an SDK which contains development versions of all libraries in the rootfs image, and not just the basic toolchain.
+
+When using the fsl-image-gui image:
+```
+bitbake -c populate_sdk fsl-image-gui
+```
+
+When using the fsl-image-qt5 image:
+```
+bitbake -c populate_sdk fsl-image-qt5
 ```
 
 ### Install the toolchain
@@ -408,7 +422,7 @@ $ bitbake meta-toolchain-qt
 Install the tools by running it:
 
 ```
-$ tmp/deploy/sdk/fslc-x11-glibc-x86_64-meta-toolchain-armv7at2hf-neon-toolchain-2.4.1.sh
+tmp/deploy/sdk/fsl-imx-xwayland-glibc-x86_64-fsl-image-gui-aarch64-toolchain-4.19-warrior.sh
 ```
 
 Reply to all defaults 'y'
@@ -417,7 +431,8 @@ Reply to all defaults 'y'
 
 Each time you wish to use the toolchain in a new shell session, you need to source the environment setup script:
 ```
-$ source /opt/fslc-fb/2.4.1/environment-setup-armv7at2hf-neon-fslc-linux-gnueabi
+source /opt/fsl-imx-xwayland/4.19-warrior/environment-setup-aarch64-poky-linux
+export LDFLAGS=
 ```
 
 ---
