@@ -1,4 +1,5 @@
 ### [Noritake-Itron Board Support Platform User Manual](https://github.com/noritake-itron/itron-bsp-manual/wiki)
+##
 # Build the Yocto Linux
 
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
@@ -126,7 +127,7 @@ repo sync -j4
 ##
 ## Supported Yocto features and options
 
-###### *[ << . ](#Itron-BSP-platform) [3](#Supported-Yocto-features-and-options) [ . >> ](#markdown-header-5)*
+###### *[ << . ](#Itron-BSP-platform) [3](#Supported-Yocto-features-and-options) [ . >> ](#Setup-and-build-Yocto)*
 
 ### Supported machines
 
