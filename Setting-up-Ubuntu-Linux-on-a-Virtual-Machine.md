@@ -1,23 +1,20 @@
 ### [Noritake-Itron Board Support Platform User Manual](https://github.com/noritake-itron/itron-bsp-manual/wiki)
+##
 # Setting up Ubuntu Linux on a Virtual Machine
 
----
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 
----
+##
 ## Index
 * [Downloading VMware Workstation](#Downloading-VMware-Workstation)
 * [Installing VMware Workstation](#Installing-VMware-Workstation)
 * [After Installation](#After-Installation)
 * [Installing Ubuntu in VMware](#Installing-Ubuntu-in-VMware)
 
----
-###### *[ << . ](#Noritake-Itron-Board-Support-Platform-User-Manual) [1](#Downloading-VMware-Workstation) [ . >> ](#Installing-VMware-Workstation)*
----
-Note: This method is for a Windows virtual machine.
-
-
+##
 ## Downloading VMware Workstation
+ 
+###### *[ << . ](#Noritake-Itron-Board-Support-Platform-User-Manual) [1](#Downloading-VMware-Workstation) [ . >> ](#Installing-VMware-Workstation)*
 
 To download VMware Workstation:
  
@@ -34,10 +31,11 @@ If the installer fails to download, try:
 * Disable the pop-up blocker in your web browser
 * Disable the pop-up blocker in your web browser
 * Download using a different web browser application
----
-###### *[ << . ](#Downloading-VMware-Workstation) [2](#Installing-VMware-Workstation) [ . >> ](#After-Installation)*
----
+
+##
 ## Installing VMware Workstation
+
+###### *[ << . ](#Downloading-VMware-Workstation) [2](#Installing-VMware-Workstation) [ . >> ](#After-Installation)*
 
 You must have only one VMware Workstation installed at a time. You must uninstall the previous version of VMware Workstation before installing a new version.
 If the installer reports an error when you run it, you must verify the download. For more information, see [Verifying the integrity of downloaded installer files](https://kb.vmware.com/s/article/1537?r=2&other.KM_Utility.getArticleDetails=1&other.KM_Utility.getArticleMetadata=1&other.KM_Utility.getAllTranslatedLanguages=1&ui-comm-runtime-components-aura-components-siteforce-qb.Quarterback.validateRoute=1).
@@ -61,11 +59,10 @@ Follow the on-screen instructions to finish the installation.
 
 Restart the host machine.
 
----
-###### *[ << . ](#Installing-VMware-Workstation) [3](#After-Installation) [ . >> ](#Installing-Ubuntu-in-VMware)*
----
-
+##
 ## After Installation
+
+###### *[ << . ](#Installing-VMware-Workstation) [3](#After-Installation) [ . >> ](#Installing-Ubuntu-in-VMware)*
 
 On Windows host systems:
 
@@ -73,11 +70,10 @@ On Windows host systems:
 
 * To start VMware Workstation on a Windows host system, select Start > Programs > VMware Workstation.
 
----
-###### *[ << . ](#After-Installation) [4](#Installing-Ubuntu-in-VMware)*
----
-
+##
 ## Installing Ubuntu in VMware
+
+###### *[ << . ](#After-Installation) [4](#Installing-Ubuntu-in-VMware)*
 
 Navigate to the [Ubuntu Downloads page](https://www.ubuntu.com/download/alternative-downloads)
 Click on a version to download it. Version 16 or above recommended.
@@ -108,8 +104,7 @@ When all is done you’ll be presented with the Ubuntu login screen. So enter yo
 
 Click the clock in the top right to set your time and date settings.
 
----
+##
 ###### *[<< back to Top](#Setting-up-Ubuntu-Linux-on-a-Virtual-Machine)*
 
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
----
