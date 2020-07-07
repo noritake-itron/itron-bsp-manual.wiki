@@ -33,7 +33,7 @@
 ##
 ## Setting a development environment
 
-###### *[ << . ](#Noritake-Itron-Board-Support-Platform-User-Manual) [1](#Setting-a-development-environment) [ . >> ](#Itron-BSP-platform)*
+###### *[ << . ](#Build-the-Yocto-Linux) [1](#Setting-a-development-environment) [ . >> ](#Itron-BSP-platform)*
 
 ### Supported Linux distributions
 
