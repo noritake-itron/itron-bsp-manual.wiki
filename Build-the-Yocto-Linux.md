@@ -1,9 +1,9 @@
 ### [Noritake-Itron Board Support Platform User Manual](https://github.com/noritake-itron/itron-bsp-manual/wiki)
 # Build the Yocto Linux
----
+
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 
----
+
 ## Index
 * [Setting a development environment](#setting-a-development-environment)
   * [Supported Linux distributions](#supported-linux-distributions)
@@ -29,9 +29,9 @@
   * [Install the toolchain](#install-the-toolchain)
   * [Use the toolchain](#use-the-toolchain)
 
----
+
 ###### *[ << . ](#Noritake-Itron-Board-Support-Platform-User-Manual) [1](#Setting-a-development-environment) [ . >> ](#Itron-BSP-platform)*
----
+
 
 ## Setting a development environment
 
@@ -82,9 +82,9 @@ mercurial automake groff curl lzop asciidoc u-boot-tools dos2unix mtd-utils pv \
 libncurses5 libncurses5-dev libncursesw5-dev libelf-dev zlib1g-dev
 ```
 
----
+
 ###### *[ << . ](#Setting-a-development-environment) [2](#Itron-BSP-platform) [ . >> ](#Supported-Yocto-features-and-options)*
----
+
 
 ## Itron BSP platform
 
@@ -125,9 +125,9 @@ To update BSP sources please use the following command:
 repo sync -j4
 ```
 
----
+
 ###### *[ << . ](#Itron-BSP-platform) [3](#Supported-Yocto-features-and-options) [ . >> ](#markdown-header-5)*
----
+
 
 ## Supported Yocto features and options
 
@@ -153,9 +153,9 @@ The following distros are supported by Noritake-Itron:
 
 * **fsl-imx-xwayland**: Distro for Wayland with X11. This distro includes both Wayland and X11 features.
 
----
+
 ###### *[ << . ](#Supported-Yocto-features-and-options) [4](#Setup-and-build-Yocto) [ . >> ](#Deploy-an-image-to-a-bootable-SD-card)*
----
+
 
 ## Setup and build Yocto
 
@@ -330,9 +330,9 @@ bitbake -c cleansstate recipe
 ```
 Remove tmp dir and sstate-cache and downloads.
 
----
+
 ###### *[ << . ](#Setup-and-build-Yocto) [5](#Deploy-an-image-to-a-bootable-SD-card) [ . >> ](#The-Yocto-toolchain)*
----
+
 
 ## Deploy an image to a bootable SD card
 
@@ -380,9 +380,9 @@ sudo MACHINE=tx10 ./create-yocto-sdcard.sh -b build_xwayland -i fsl-image-qt5 -a
 
 If you don't use the '-a' option, a default rootfs size of 3700MiB will be used.
 
----
+
 ###### *[ << . ](#Deploy-an-image-to-a-bootable-SD-card) [6](#The-Yocto-toolchain)*
----
+
 
 ## The Yocto toolchain
 
@@ -438,9 +438,7 @@ source /opt/fsl-imx-xwayland/4.19-warrior/environment-setup-aarch64-poky-linux
 export LDFLAGS=
 ```
 
----
+
 ###### *[<< back to Top](#Build-the-Yocto-Linux)*
 
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
-
----
