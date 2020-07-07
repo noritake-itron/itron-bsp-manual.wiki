@@ -1,6 +1,5 @@
 # Noritake-Itron Board Support Platform User Manual
 
----
 ## Index
 
 * [Noritake-Itron BSP information](https://github.com/noritake-itron/itron-bsp-manual/wiki/Noritake-Itron-BSP-information)
@@ -31,6 +30,4 @@
   * [After Installation](https://github.com/noritake-itron/itron-bsp-manual/wiki/setting-up-ubuntu-linux-on-a-virtual-machine#After-Installation)
   * [Installing Ubuntu in VMware](https://github.com/noritake-itron/itron-bsp-manual/wiki/setting-up-ubuntu-linux-on-a-virtual-machine#Installing-Ubuntu-in-VMware)
 
----
 ###### [<< back to Top](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home#markdown-header-Noritake-Itron-Board-Support-Platform-User-Manual)
----
