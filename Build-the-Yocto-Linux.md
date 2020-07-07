@@ -11,7 +11,7 @@
   * [Required packages](#required-packages)
 * [Itron BSP platform](#itron-bsp-platform)
   * [Repo installation](#repo-installation)
-  * [Download Yocto Warrior BSP](#download-yocto-rocko-bsp=)
+  * [Download Yocto Warrior BSP](#download-yocto-rocko-bsp)
 * [Supported Yocto features and options](#supported-yocto-features-and-options)
   * [Supported machines](#supported-machines)
   * [Supported images](#supported-images)
