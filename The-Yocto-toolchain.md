@@ -25,7 +25,7 @@
 ##
 ## Setting a development environment
 
-###### *[ << . ](#markdown-header-tx-software-platform-manual) [1](#Setting-a-development-environment) [ . >> ](#itron-bsp-platform)*
+###### *[ << . ](#The-Yocto-Toolchain) [1](#Setting-a-development-environment) [ . >> ](#itron-bsp-platform)*
 
 ### Supported Linux distributions
 
@@ -75,7 +75,7 @@ libncurses5 libncurses5-dev libncursesw5-dev libelf-dev zlib1g-dev
 ##
 ## Itron BSP platform
 
-###### *[ << . ](#Setting-a-development-environment) [2](#Itron-BSP-platform) [ . >> ](#Setup and build the toolchain)*
+###### *[ << . ](#Setting-a-development-environment) [2](#Itron-BSP-platform) [ . >> ](#Setup-and-build-the-toolchain)*
 
 ### Repo installation
 
@@ -119,7 +119,7 @@ repo sync -j4
 ##
 ## Setup and build the toolchain
 
-###### *[ << . ](#Itron-BSP-platform) [3](#Setup and build the toolchain) [ . >> ](#Install-the-toolchain)*
+###### *[ << . ](#Itron-BSP-platform) [3](#Setup-and-build-the-toolchain) [ . >> ](#Install-the-toolchain)*
 
 ### Setting the Yocto environment
 
@@ -176,7 +176,7 @@ bitbake -c populate_sdk fsl-image-qt5
 ##
 ## Install the toolchain
 
-###### *[ << . ](#Setup and build the toolchain) [4](#Install-the-toolchain) [ . >> ](#Use the toolchain)*
+###### *[ << . ](#Setup-and-build-the-toolchain) [4](#Install-the-toolchain) [ . >> ](#Use-the-toolchain)*
  
 When you successfully build the toolchain you can install tools.
 
@@ -201,7 +201,7 @@ tmp/deploy/sdk/fsl-imx-xwayland-glibc-x86_64-fsl-image-qt5-aarch64-toolchain-4.1
 ##
 ## Use the toolchain
 
-###### *[ << . ](#Install-the-toolchain) [5](#Use the toolchain)*
+###### *[ << . ](#Install-the-toolchain) [5](#Use-the-toolchain)*
 
 Each time you wish to use the toolchain in a new shell session, you need to source the environment setup script:
 
