@@ -340,6 +340,7 @@ To deploy the image you can use the Itron SD card creation script.
 
 ### Script usage
 
+```
 sudo MACHINE=<tx10> ./create-yocto-sdcard.sh [options] /dev/sdX
 ```
 
@@ -421,6 +422,7 @@ bitbake -c populate_sdk fsl-image-qt5
 
 Install the tools by running it:
 
+
 ```
 tmp/deploy/sdk/fsl-imx-xwayland-glibc-x86_64-fsl-image-gui-aarch64-toolchain-4.19-warrior.sh
 ```
@@ -430,6 +432,7 @@ Reply to all defaults 'y'
 ### Use the toolchain
 
 Each time you wish to use the toolchain in a new shell session, you need to source the environment setup script:
+
 ```
 source /opt/fsl-imx-xwayland/4.19-warrior/environment-setup-aarch64-poky-linux
 export LDFLAGS=
