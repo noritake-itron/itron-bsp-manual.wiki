@@ -1,10 +1,10 @@
 ### [Noritake-Itron Board Support Platform User Manual](https://github.com/noritake-itron/itron-bsp-manual/wiki)
 # The Yocto Toolchain
 
----
+
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 
----
+
 ## Index
 * [Setting a development environment](#setting-a-development-environment)
   * [Supported Linux distributions](#supported-linux-distributions)
@@ -22,9 +22,9 @@
 * [Install the toolchain](#install-the-toolchain)
 * [Use the toolchain](#use-the-toolchain)
 
----
+
 ###### *[ << . ](#markdown-header-tx-software-platform-manual) [1](#Setting-a-development-environment) [ . >> ](#itron-bsp-platform)*
----
+
 
 ## Setting a development environment
 
@@ -73,9 +73,9 @@ mercurial automake groff curl lzop asciidoc u-boot-tools dos2unix mtd-utils pv \
 libncurses5 libncurses5-dev libncursesw5-dev libelf-dev zlib1g-dev
 ```
 
----
+
 ###### *[ << . ](#Setting-a-development-environment) [2](#Itron-BSP-platform) [ . >> ](#Setup and build the toolchain)*
----
+
 
 ## Itron BSP platform
 
@@ -118,9 +118,9 @@ To update BSP sources please use the following command:
 repo sync -j4
 ```
 
----
+
 ###### *[ << . ](#Itron-BSP-platform) [3](#Setup and build the toolchain) [ . >> ](#Install-the-toolchain)*
----
+
 
 ## Setup and build the toolchain
 
@@ -202,9 +202,9 @@ tmp/deploy/sdk/fsl-imx-xwayland-glibc-x86_64-fsl-image-qt5-aarch64-toolchain-4.1
 ###### *Note: the toolchain above is for the framebuffer version with the Qt support*
 ###### *Note: to run commands above you have to be inside the Yocto build directory*
 
----
+
 ###### *[ << . ](#Install-the-toolchain) [5](#Use the toolchain)*
----
+
 
 ## Use the toolchain
 
@@ -226,9 +226,7 @@ export LDFLAGS=
 
 ###### *Note: the toolchain above is for the version without X11*
 
----
+
 ###### *[<< back to Top](#The-Yocto-Toolchain)*
 
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
-
----
