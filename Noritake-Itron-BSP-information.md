@@ -1,17 +1,13 @@
 ### [Noritake-Itron Board Support Platform User Manual](https://github.com/noritake-itron/itron-bsp-manual/wiki)
 # Noritake-Itron BSP information
 
----
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
 
----
 ## Index
 * [Release Notes](#Release-Notes)
 * [Noritake-Itron Repositories](#Noritake-Itron-Repositories)
 
----
 ###### *[ << . ](#Noritake-Itron-Board-Support-Platform-User-Manual) [1](#Release-Notes) [ . >> ](#Noritake-Itron-Repositories)*
----
 
 ## Release Notes
 
@@ -43,9 +39,8 @@ The following distros are supported by Noritake-Itron:
 * **fsl-imx-xwayland**: Distro for Wayland with X11. This distro includes both Wayland and X11 features.
 
 
----
 ###### *[ << . ](#Release-Notes) [2](#Noritake-Itron-Repositories)*
----
+
 
 ## Noritake-Itron Repositories
 
@@ -59,11 +54,11 @@ The following distros are supported by Noritake-Itron:
 | Linux | linux-imx | https://github.com/noritake-itron/linux-imx |
 | U-Boot | uboot-imx | https://github.com/noritake-itron/uboot-imx |
 
----
+
 ###### *[<< back to Top](#Noritake-Itron-BSP-information)*
 
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
----
+
 
 
 
