@@ -6,10 +6,12 @@
 
 ##
 ## Index
-* [The TX Create Yocto SD Card script](https://github.com/noritake-itron/itron-bsp-manual/wiki/deploy-the-yocto-with-tx-create-sd-card-script#markdown-header-the-tx-create-yocto-sd-card-script)
-* [The SD card script usage and options](https://github.com/noritake-itron/itron-bsp-manual/wiki/deploy-the-yocto-with-tx-create-sd-card-script#markdown-header-the-sd-card-script-usage-and-options)
-* [Deploy the Yocto to eMMC or NAND with the recovery image](https://github.com/noritake-itron/itron-bsp-manual/wiki/deploy-the-yocto-with-tx-create-sd-card-script#markdown-header-deploy-the-yocto-to-emmc-or-nand-with-the-recovery-image)
-* [Alternative ways to deploy Yocto to SD card](https://github.com/noritake-itron/itron-bsp-manual/wiki/deploy-the-yocto-with-tx-create-sd-card-script#markdown-header-alternative-ways-to-deploy-yocto-to-sd-card)
+* [Noritake-Itron SD card creation scripts](##Noritake-Itron-SD-card-creation-scripts)
+* [The SD card script usage and options](#the-sd-card-script-usage-and-options)
+  *[Usage](#usage)
+  *[Options](#options)
+* [Deploy the Yocto to eMMC with the recovery image](#deploy-the-yocto-to-emmc-with-the-recovery-image)
+* [Alternative ways to deploy Yocto to SD card](#alternative-ways-to-deploy-yocto-to-sd-card)
 
 ##
 ## Noritake-Itron SD card creation scripts
