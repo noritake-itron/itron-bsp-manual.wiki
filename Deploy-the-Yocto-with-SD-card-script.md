@@ -25,7 +25,7 @@ We can use the output of the Yocto build to create a bootable SD card, and use i
 ##
 ## The SD card script usage and options
 
-###### *[ << . ](#Noritake-Itron-SD-card-creation-scripts) [2](#The-SD-card-script-usage-and-options) [ . >> ](#Deploy-the-Yocto-to-eMMC-or-NAND-with-the-recovery-image)*
+###### *[ << . ](#Noritake-Itron-SD-card-creation-scripts) [2](#The-SD-card-script-usage-and-options) [ . >> ](#Deploy-the-Yocto-to-eMMC-with-the-recovery-image)*
 
 ### Usage
 
@@ -66,9 +66,9 @@ If you don't use the '-a' option, a default rootfs size of 7400MiB will be used.
 Once the script is done, you can use the SD card to boot the Yocto linux on your board.
 
 ##
-## Deploy the Yocto to eMMC or NAND with the recovery image
+## Deploy the Yocto to eMMC with the recovery image
 
-###### *[ << . ](#The-SD-card-script-usage-and-options) [3](#Deploy-the-Yocto-to-eMMC-or-NAND-with-the-recovery-image) [ . >> ](#Alternative-ways-to-deploy-Yocto-to-SD-card)*
+###### *[ << . ](#The-SD-card-script-usage-and-options) [3](#Deploy-the-Yocto-to-eMMC-with-the-recovery-image) [ . >> ](#Alternative-ways-to-deploy-Yocto-to-SD-card)*
 
 With the TX Create Yocto SD Card script you can create also the special version of SD card - TX recovery SD card.
 
@@ -85,7 +85,7 @@ install_yocto.sh -b tx10
 ##
 ## Alternative ways to deploy Yocto to SD card
 
-###### *[ << . ](#Deploy-the-Yocto-to-eMMC-or-NAND-with-the-recovery-image) [4](#Alternative-ways-to-deploy-Yocto-to-SD-card)
+###### *[ << . ](#Deploy-the-Yocto-to-eMMC-with-the-recovery-image) [4](#Alternative-ways-to-deploy-Yocto-to-SD-card)
 
 ### Use the dd command
 
