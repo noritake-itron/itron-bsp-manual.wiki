@@ -375,7 +375,7 @@ sudo MACHINE=tx10 ./create-yocto-sdcard.sh -b build_xwayland -i fsl-image-qt5 -a
 
 * -n Add a release Notes text file.
 
-If you don't use the '-a' option, a default rootfs size of 3700MiB will be used.
+If you don't use the '-a' option, a default rootfs size of 7400MiB will be used.
 
 ##
 ## The Yocto toolchain
