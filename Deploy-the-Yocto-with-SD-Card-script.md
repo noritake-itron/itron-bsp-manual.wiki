@@ -1,1 +1,0 @@
-# Deploy the Yocto with SD Card script
