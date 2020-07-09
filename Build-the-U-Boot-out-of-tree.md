@@ -12,7 +12,7 @@
   * [Update U-Boot sources](#update-u-boot-sources)
 * [Setup and build the U-Boot](#setup-and-build-the-u-boot)
   * [Source the environment setup script](#source-the-environment-setup-script)
-  * [Build the U-Boot](https://github.com/noritake-itron/itron-bsp-manual/wiki/build-the-u-boot-out-of-tree#markdown-header-build-the-u-boot)
+  * [Build the U-Boot](#build-the-u-boot)
 * [Deploy the U-Boot to an SD card](#deploy-the-u-boot-to-an-sd-card)
 * [Customise the U-Boot](#customise-the-u-boot)
   * [Disable the splash screen](#disable-the-splash-screen)
