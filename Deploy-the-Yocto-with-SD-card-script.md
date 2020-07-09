@@ -122,6 +122,6 @@ sudo dd if=tmp/deploy/images/tx10/fsl-image-qt5-tx10.sdcard of=/dev/sdX bs=1M &&
 ```
 
 ##
-######*[<< back to Top](#Deploy-the-Yocto-with-SD-card-script)*
+###### *[<< back to Top](#Deploy-the-Yocto-with-SD-card-script)*
 
-######*[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
+###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
