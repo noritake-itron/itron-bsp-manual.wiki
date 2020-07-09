@@ -7,21 +7,21 @@
 ##
 ## Index
 * [Obtain sources and the toolchain](#obtain-sources-and-the-toolchain)
-      * [Obtain and install the toolchain](#obtain-and-install-the-toolchain)
-      * [Obtain U-Boot sources](#obtain-u-boot-sources)
-      * [Update U-Boot sources](#update-u-boot-sources)
+  * [Obtain and install the toolchain](#obtain-and-install-the-toolchain)
+  * [Obtain U-Boot sources](#obtain-u-boot-sources)
+  * [Update U-Boot sources](#update-u-boot-sources)
 * [Setup and build the U-Boot](#setup-and-build-the-u-boot)
-      * [Source the environment setup script](#source-the-environment-setup-script)
-      * [Build the U-Boot](https://github.com/noritake-itron/itron-bsp-manual/wiki/build-the-u-boot-out-of-tree#markdown-header-build-the-u-boot)
+  * [Source the environment setup script](#source-the-environment-setup-script)
+  * [Build the U-Boot](https://github.com/noritake-itron/itron-bsp-manual/wiki/build-the-u-boot-out-of-tree#markdown-header-build-the-u-boot)
 * [Deploy the U-Boot to an SD card](#deploy-the-u-boot-to-an-sd-card)
 * [Customise the U-Boot](#customise-the-u-boot)
-      * [Disable the splash screen](#disable-the-splash-screen)
-      * [Change the splash source](#change-the-splash-source)
+  * [Disable the splash screen](#disable-the-splash-screen)
+  * [Change the splash source](#change-the-splash-source)
 
 ##
 ## Obtain sources and the toolchain
 
-######*[ << . ](#Build-the-U-Boot-out-of-tree) [1](#Obtain-sources-and-the-toolchain) [ . >> ](#Setup-and-build-the-U-Boot)*
+###### *[ << . ](#Build-the-U-Boot-out-of-tree) [1](#Obtain-sources-and-the-toolchain) [ . >> ](#Setup-and-build-the-U-Boot)*
 
 ### Obtain and install the toolchain
 
@@ -55,7 +55,7 @@ git pull
 ##
 ## Setup and build the U-Boot
 
-######*[ << . ](#Obtain-sources-and-the-toolchain) [2](#Setup-and-build-the-U-Boot) [ . >> ](#Deploy-the-U-Boot-to-an-SD-card)*
+###### *[ << . ](#Obtain-sources-and-the-toolchain) [2](#Setup-and-build-the-U-Boot) [ . >> ](#Deploy-the-U-Boot-to-an-SD-card)*
 
 ### Source the environment setup script
 
@@ -103,13 +103,13 @@ make -j4
 ##
 ## Deploy the U-Boot to an SD card
 
-######*[ << . ](#Setup-and-build-the-U-Boot) [3](#Deploy-the-U-Boot-to-an-SD-card) [ . >> ](#Customise-the-U-Boot)*
+###### *[ << . ](#Setup-and-build-the-U-Boot) [3](#Deploy-the-U-Boot-to-an-SD-card) [ . >> ](#Customise-the-U-Boot)*
 
 If you want to install the built U-Boot on an SD card:
 
 ```
-$ sudo dd if=SPL of=/dev/sdX bs=1K seek=1; sync
-$ sudo dd if=u-boot.img of=/dev/sdX bs=1K seek=69; sync
+sudo dd if=SPL of=/dev/sdX bs=1K seek=1; sync
+sudo dd if=u-boot.img of=/dev/sdX bs=1K seek=69; sync
 ```
 ###### *Note: Replace /dev/sdX with the correct device*
 
@@ -117,14 +117,14 @@ If you want to use our recovery SD card to flash the built U-Boot to NAND flash/
 then copy it to the appropriate location in the SD card:
 
 ```
-$ sudo cp SPL /media/rootfs/opt/images/Yocto/
-$ sudo cp u-boot.img /media/rootfs/opt/images/Yocto/
+sudo cp SPL /media/rootfs/opt/images/Yocto/
+sudo cp u-boot.img /media/rootfs/opt/images/Yocto/
 ```
 
 ##
 ## Customise the U-Boot
 
-######*[ << . ](#Deploy-the-U-Boot-to-an-SD-card) [4](#Customise-the-U-Boot)
+###### *[ << . ](#Deploy-the-U-Boot-to-an-SD-card) [4](#Customise-the-U-Boot)
 
 ### Disable the splash screen
 
@@ -163,11 +163,9 @@ To disable the automatic selection:
 
 YOUR_SELECTION should be one of {sd, emmc, nand} (nand means UBIFS)
 
-######*Note: In case the rootfs is a UBIFS, mounting it in order to load the splash file will add a few seconds to the boot time.*
+###### *Note: In case the rootfs is a UBIFS, mounting it in order to load the splash file will add a few seconds to the boot time.*
 
----
-######*[<< back to Top](##Build-the-U-Boot-out-of-tree)*
+##
+###### *[<< back to Top](##Build-the-U-Boot-out-of-tree)*
 
-######*[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
-
----
+###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
