@@ -166,6 +166,6 @@ YOUR_SELECTION should be one of {sd, emmc, nand} (nand means UBIFS)
 ###### *Note: In case the rootfs is a UBIFS, mounting it in order to load the splash file will add a few seconds to the boot time.*
 
 ##
-###### *[<< back to Top](##Build-the-U-Boot-out-of-tree)*
+###### *[<< back to Top](#Build-the-U-Boot-out-of-tree)*
 
 ###### *[<< back to Home](https://github.com/noritake-itron/itron-bsp-manual/wiki/Home)*
